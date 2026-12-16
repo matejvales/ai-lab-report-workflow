@@ -1,0 +1,25 @@
+# Izmišljen primer projekta: laboratorijske vaje iz meritev. Poti so relativne na imenik te datoteke.
+predmet: Laboratorijske vaje iz meritev
+ustanova: [Institucija (ime), Enota (ime)]
+naslov: Poročilo laboratorijskih vaj
+podnaslov: Vaji 1 in 2 ter vaja 3 (obdelava meritev)
+avtorji: [Avtor A, Avtor B]
+mentor: {oznaka: Asistent, ime: as. dr. Ime Priimek}
+kraj_datum: Kraj, mesec leto
+prepovedano_v_besedilu: [TODO]
+izhod: izhod/demo.docx
+osnutki: osnutki
+vrednosti: zapiski/vrednosti.yaml
+deli:
+  - {naslov: "Del I: Vaji 1 in 2", vaje: [1, 2]}
+  - {naslov: "Del II: Vaja 3 – Obdelava meritev", vaje: [3]}
+vaje:
+  - {st: 1, naslov: Umerjanje temperaturnega senzorja NTC, strani: [1, 2]}
+  - {st: 2, naslov: Merjenje odziva RC člena, strani: [1, 2]}
+  - {st: 3, naslov: Obdelava meritev, strani: [1, 2]}
+oblika:
+  pisava: Calibri
+  velikost: 11
+  robovi_cm: 2.5
+  nova_stran_na_vajo: true
+  besed_na_stran: 140

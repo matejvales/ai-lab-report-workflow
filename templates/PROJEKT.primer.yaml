@@ -1,0 +1,34 @@
+# Primer izpolnjenega PROJEKT.yaml (primer: vaji 1 in 2 laboratorijskih vaj iz meritev). Kopiraj v <_porocilo>/PROJEKT.yaml in prilagodi.
+# Vse poti so relativne na imenik, kjer leži ta datoteka.
+predmet: Laboratorijske vaje iz meritev
+ustanova: [Institucija (ime), Enota (ime)]   # 1. vrstica velika krepko, ostale manjše
+naslov: Poročilo laboratorijskih vaj
+podnaslov: Vaji 1 in 2
+avtorji: [Avtor A, Avtor B]       # »Avtor:« / »Avtorja:« / »Avtorji:« po številu
+mentor: {oznaka: Asistent, ime: as. dr. Ime Priimek}
+kraj_datum: Kraj, mesec leto
+prepovedano_v_besedilu: [Priimek]            # nikjer v besedilu ali docx
+izhod: izhod/Porocilo.docx
+osnutki: osnutki                            # osnutki/vaja<st>.md
+vrednosti: zapiski/vrednosti.yaml
+deli:                                       # naslovi 1. ravni; del se začne pred prvo prisotno vajo
+  - {naslov: "Del I: Laboratorijske vaje 1–2", vaje: [1, 2]}
+vaje:                                       # po vrstnem redu v dokumentu
+  - st: 1
+    naslov: Izdelava tiskanega vezja
+    strani: [1, 3]                          # razpon strani; iz njega izhaja omejitev besed
+    obvezno: ["tabela ocenjeno/simulirano/izmerjeno", "zaključek"]
+  - st: 2
+    naslov: Wheatstonov mostič z merilnimi lističi
+    strani: [1, 3]
+    obvezno: ["statična karakteristika", "meritev z in brez ojačevalnika"]
+predpostavke:                               # null = avtor mora potrditi v VPRASANJA.md
+  urna_postavka_eur: null
+  cas_na_tocko_s: null
+oblika:
+  pisava: Calibri
+  velikost: 11
+  robovi_cm: 2.5
+  nova_stran_na_vajo: true
+  besed_na_stran: 350                       # za preverjanje obsega besed (neobvezno)
+  dodatne_enote: []                         # enote, pred katerimi je nedeljiv presledek

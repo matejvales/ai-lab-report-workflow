@@ -1,0 +1,8 @@
+# Knjiga vrednosti (izmišljene meritve). V besedilu se uporabljajo kot {val:id}, {val:id:n} (število), {val:id:u} (enota).
+vrednosti:
+  r25_v1: {vrednost: "10.12", enota: kΩ, vir: "zapisnik, tabela 1", zanesljivost: visoka, potrjeno: true}
+  beta_v1: {vrednost: "3950", enota: K, vir: "zapisnik, tabela 1", zanesljivost: visoka, potrjeno: true}
+  odstopanje_v1: {vrednost: "0.6", enota: "%", vir: "izračun", zanesljivost: visoka, potrjeno: true}
+  tau_v2: {vrednost: "1.02", enota: ms, vir: "zapisnik, tabela 2", zanesljivost: visoka, potrjeno: true}
+  fc_v2: {vrednost: "156", enota: Hz, vir: "zapisnik, tabela 3", zanesljivost: srednja, potrjeno: true}
+  n_v3: {vrednost: "5", enota: "", vir: "zapisnik, tabela 4", zanesljivost: visoka, potrjeno: true}
